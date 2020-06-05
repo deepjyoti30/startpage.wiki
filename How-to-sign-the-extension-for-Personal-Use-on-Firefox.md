@@ -8,7 +8,7 @@ Install node.js/npm from [nodejs.org](https://nodejs.org) so we can install the 
 
 To install the web-ext tools so we can build the extension, run this command in a terminal after installing npm:
 
-```npm install -g web-extension```
+```npm install -g web-ext```
 
 Then change directory into the same directory as the startpage extension files. Example: ```cd startpage```
 Then use web-ext to build the extension:
