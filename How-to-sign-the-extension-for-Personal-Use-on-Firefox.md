@@ -21,13 +21,11 @@ This will create a directory called web-ext-artifacts and in which there will be
 
 To get the extension signed by Mozilla you have to go to the [Mozilla Developer Hub](https://addons.mozilla.org/en-US/developers/) and sign in with a Firefox Account.
 
-Select "Distribute on my own"
-
-Then click "Upload File" and select the startpage directory, then web-ext-artifacts, then the zip file that was just created.
-
-Then select compatibility with Firefox and Firefox for Android
-
-Then hit "Sign add-on", Click "No" for source-code distribution and then wait 5-10 minutes.
+1. Click "Submit Your First Addon"
+2. Select "Distribute on my own"
+3. Then click "Upload File" and select the startpage directory, then web-ext-artifacts, then the zip file that was just created.
+4. Then select compatibility with Firefox and Firefox for Android
+5. Then hit "Sign add-on", Click "No" for source-code distribution and then wait 5-10 minutes.
 
 ### Downloading the signed extension
 
