@@ -1,3 +1,5 @@
+## Table of Contents
+
 - **[Chrome]()**
     - [Installation](#installation-on-chrome)
 - **[Firefox]()**
