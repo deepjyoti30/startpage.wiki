@@ -1,11 +1,21 @@
 ## Table of Contents
 
+- **[Opening Settings](#opening-settings)**
 - **[Supported values in settings](#supported-values-in-settings)**
 - **[Customizing the squares](#customizing-the-squares)**
 
+## Opening settings
+
+Settings menu can be opened in more than one ways.
+
+- You can type `--setting` in the search bar and hit enter and it will open up the settings menu.
+- You can hit `ctrl+,` (control plus comma) when startpage is open and it will open the settings menu.
+
+The latter was added since the search bar can be hidden by editing the config, so there was need for an alternate way.
+
 ## Supported values in settings
 
-You can edit the settings by writing ```--setting``` in the search bar and clicking enter.
+You can open settings by following one of the ways above.
 
 A JSON editor will open up where you can make the changes.
 
