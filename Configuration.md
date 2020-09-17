@@ -29,6 +29,7 @@ A JSON editor will open up where you can make the changes.
 | disableSearchBar | \<false \| true\> | false | Hide the search bar |
 | disable24Hour | \<false \| true\> | true | Disable 24 hour clock and show time in 12 hour format |
 | disableWeather | \<false \| true\> | true | Disable the weather beside the date |
+| settingsIcon | \<false \| true \> | false | Show the settings icon on the bottom right |
 | weatherConf | Object (Check default for child keys) | {"location": "Pune India","unit": "fah"}| Configuration for the weather, location and unit etc. In "unit", "fah" is short for Fahrenheit and "cel" for Celcius, however the whole word can also be passed. |
 | squares | Object of arrays | Check [config.json](https://github.com/deepjyoti30/startpage/blob/master/config.json) for default values | Values and Names of shortcuts for the cards. |
 
