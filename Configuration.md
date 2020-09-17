@@ -10,6 +10,7 @@ Settings menu can be opened in more than one ways.
 
 - You can type `--setting` in the search bar and hit enter and it will open up the settings menu.
 - You can hit `ctrl+,` (control plus comma) when startpage is open and it will open the settings menu.
+- You can open it by clicking on the settings icon on the bottom right of the page. (This might not be enabled by default. To enable go to settings by any of the above methods and update the `settingsIcon` field to `true`)
 
 The latter was added since the search bar can be hidden by editing the config, so there was need for an alternate way.
 
