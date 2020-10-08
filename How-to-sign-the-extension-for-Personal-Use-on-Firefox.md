@@ -48,3 +48,5 @@ Then under files, click the .xpi file and install it!
 ### You're done!
 
 Written by [Reese](https://github.com/reesericci)
+
+(this is a test change to the wiki)
