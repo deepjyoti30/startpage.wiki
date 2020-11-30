@@ -57,6 +57,23 @@ Each square can contain the following values.
   ```
 </details>
 <details>
+  <summary>Url</summary>
+
+  ## Url
+  Should be a link. This will make the title of the square card clickable, i:e the title will have a nested `a` with the `href` set to the 
+  provided link. If the link is not passed then the title will not be clickable. If the link is passed, the title will be behave like a 
+  link.
+
+  **Datatype**: String
+
+  For eg: If you have a square with the name `Media` and you want it to open [youtube.com](https://youtube.com) when clicked, you can pass 
+  something like this
+
+  ```json
+  "url": "https://youtube.com"
+  ```
+</details>
+<details>
   <summary>Color</summary>
 
   ## Color
