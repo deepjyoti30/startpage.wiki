@@ -2,7 +2,11 @@
 
 To make the startpage extension permanent and not have to re-add the extension every time you restart Firefox, you must build the extension/your config and get it signed by Mozilla.
 
-### Building the extension
+
+### Download the latest zip file for the Releases tab and skip step 1 if you don't want to make changes to the source.
+
+
+### 1) Building the extension if you make changes to the code
 
 Install node.js/npm from [nodejs.org](https://nodejs.org) so we can install the web-ext tools.
 
@@ -17,7 +21,7 @@ Then use web-ext to build the extension:
 
 This will create a directory called web-ext-artifacts and in which there will be a zip file. This file is your built extension.
 
-### Signing the built extension
+### 2) Signing the built extension
 
 To get the extension signed by Mozilla you have to go to the [Mozilla Developer Hub](https://addons.mozilla.org/en-US/developers/) and sign in with a Firefox Account.
 
@@ -27,7 +31,7 @@ To get the extension signed by Mozilla you have to go to the [Mozilla Developer 
 4. Then select compatibility with Firefox and Firefox for Android
 5. Then hit "Sign add-on", Click "No" for source-code distribution and then wait 5-10 minutes.
 
-### Downloading the signed extension
+### 3) Downloading the signed extension
 
 Once you've waited 5-10 minutes your extension should have been signed.
 
