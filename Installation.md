@@ -10,7 +10,7 @@
 
 ### Installation on Chrome
 
-- Get the [latest release](https://github.com/deepjyoti30/startpage/releases) (zip) or clone this repo and extract it.
+- Get the [latest release source code](https://github.com/deepjyoti30/startpage/releases) (zip) or clone this repo (`master` branch) and extract it.
 - On chrome, open extensions from the tool menu or open it from [chrome://extensions](chrome://extensions).
 - Click on load unpacked, navigate to the directory where you cloned the repo and select it.
 
@@ -22,7 +22,7 @@
 
 You must build & sign the extension yourself (because Mozilla removed the extension from the store).
 
-- Get the [latest release](https://github.com/deepjyoti30/startpage/releases) (zip) or clone this repo and extract it.
+- Get the [latest release source code](https://github.com/deepjyoti30/startpage/releases) (zip) or clone this repo (`master` branch) and extract it.
 - If you would like to change the source code, please do so right after cloning.
 - Follow [these](https://github.com/deepjyoti30/startpage/wiki/How-to-sign-the-extension-for-Personal-Use-on-Firefox) instructions on building and signing for personal use.
 
