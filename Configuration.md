@@ -3,6 +3,7 @@
 - **[Opening Settings](#opening-settings)**
 - **[Supported values in settings](#supported-values-in-settings)**
 - **[Customizing the squares](#customizing-the-squares)**
+- **[Customizing the quicklinks](#customizing-the-quicklinks)**
 
 ## Opening settings
 
