@@ -24,6 +24,7 @@ A JSON editor will open up where you can make the changes.
 | ---- | ----- | ------- | ------ |
 | searchEngine | \<DuckDuckGo \| Google \| Bing \|Yahoo\> | DuckDuckGo | Search Engine to use for searching from the bar |
 | user | string | Deepjyoti (That's my name) | Name of the user to use on the welcome message |
+| title | string | startpage | Title to show in the browser window |
 | disableMessage | \<false \| true\> | false | Hide the Welcome message |
 | message | string | Not in config by default | Static custom message |
 | disableDate | \<false \| true\> | false | Hide the date |
@@ -33,6 +34,7 @@ A JSON editor will open up where you can make the changes.
 | settingsIcon | \<false \| true \> | false | Show the settings icon on the bottom right |
 | weatherConf | Object (Check default for child keys) | {"location": "Pune India","unit": "fah"}| Configuration for the weather, location and unit etc. In "unit", "fah" is short for Fahrenheit and "cel" for Celcius, however the whole word can also be passed. |
 | squares | Object of arrays | Check [config.json](https://github.com/deepjyoti30/startpage/blob/master/config.json) for default values | Values and Names of shortcuts for the cards. |
+| quickLinks | Object | Check [config.json](https://github.com/deepjyoti30/startpage/blob/master/config.json) for default values | Key and details for quick link invocation |
 
 ## Customizing the squares
 
@@ -116,3 +118,5 @@ Each square can contain the following values.
   {"name": "Netflix", "url": "https://netflix.com"}
   ```
 </details>
+
+## Customizing the quicklinks
