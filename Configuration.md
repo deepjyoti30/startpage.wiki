@@ -36,6 +36,7 @@ A JSON editor will open up where you can make the changes.
 | weatherConf      | Object (Check default for child keys)    | {"location": "Pune India","unit": "fah"}                                                                 | Configuration for the weather, location and unit etc. In "unit", "fah" is short for Fahrenheit and "cel" for Celcius, however the whole word can also be passed. |
 | squares          | Object of arrays                         | Check [config.json](https://github.com/deepjyoti30/startpage/blob/master/config.json) for default values | Values and Names of shortcuts for the cards.                                                                                                                     |
 | quickLinks       | Object                                   | Check [config.json](https://github.com/deepjyoti30/startpage/blob/master/config.json) for default values | Key and details for quick link invocation                                                                                                                        |
+| linkInNewTab | Boolean | false | This field indicates whether links should be opened in new tabs. If true, all links will be opened in new tabs (except the ones that have explicitly set `newTab` as `false`) |
 
 ## Customizing the squares
 
@@ -121,11 +122,14 @@ This is an array that will contain objects which will later be parsed to URL. Ea
 
 - name: Name of the URL
 - url: The URL.
+- newTab: Whether or not the link should be opened in a new tab
 
-For eg: If you want something like [Netflix](https://netflix.com), the object should be
+> `newTab` will be given priority of `linkInNewTab` since it is explicitly provided in every link.
+
+For eg: If you want something like [Netflix](https://netflix.com) and it should not open in a new tab, the object should be
 
 ```json
-{ "name": "Netflix", "url": "https://netflix.com" }
+{ "name": "Netflix", "url": "https://netflix.com", "newTab": false }
 ```
 
 </details>
